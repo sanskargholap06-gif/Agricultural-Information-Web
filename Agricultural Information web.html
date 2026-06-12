@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agricultural Information Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="overlay">
+            <h1>Agricultural Information Website</h1>
+            <p>Empowering Farmers Through Technology</p>
+            <button onclick="showMessage()">Explore More</button>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#crops">Crops</a></li>
+            <li><a href="#fertilizers">Fertilizers</a></li>
+            <li><a href="#irrigation">Irrigation</a></li>
+            <li><a href="#pest">Pest Control</a></li>
+            <li><a href="#schemes">Schemes</a></li>
+        </ul>
+    </nav>
+
+    <section class="cards">
+
+        <div class="card" id="crops">
+            <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854" alt="Crop Field">
+            <h2>Crop Information</h2>
+            <p>
+                Learn about Rice, Wheat, Cotton, Sugarcane,
+                Maize and their cultivation techniques.
+            </p>
+        </div>
+
+        <div class="card" id="fertilizers">
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399" alt="Fertilizers">
+            <h2>Fertilizers</h2>
+            <p>
+                Information about organic manure, compost,
+                bio-fertilizers and chemical fertilizers.
+            </p>
+        </div>
+
+        <div class="card" id="irrigation">
+            <img src="https://images.unsplash.com/photo-1563514227147-6d2ff665a6a0" alt="Irrigation">
+            <h2>Irrigation Methods</h2>
+            <p>
+                Drip irrigation, sprinkler irrigation and
+                water conservation techniques.
+            </p>
+        </div>
+
+        <div class="card" id="pest">
+            <img src="https://images.unsplash.com/photo-1523741543316-beb7fc7023d8" alt="Pest Control">
+            <h2>Pest Control</h2>
+            <p>
+                Prevent crop diseases and increase yield using
+                modern pest management methods.
+            </p>
+        </div>
+
+        <div class="card" id="schemes">
+            <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" alt="Government Schemes">
+            <h2>Government Schemes</h2>
+            <p>
+                PM-KISAN, Crop Insurance, Soil Health Card,
+                and many more farmer welfare schemes.
+            </p>
+        </div>
+
+    </section>
+
+    <section class="weather-section">
+        <h2>Today's Farming Tip</h2>
+        <p id="tip">
+            Click the button below to get a farming tip.
+        </p>
+        <button onclick="changeTip()">Get Tip</button>
+    </section>
+
+    <footer>
+        <p>
+            © 2026 Agricultural Information Website |
+            Developed Using HTML, CSS & JavaScript
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
